@@ -1,0 +1,221 @@
+{
+  "schema_version": 2,
+  "active_work_id": "dashboard-plan-172b0b86",
+  "works": {
+    "dashboard-plan-172b0b86": {
+      "work_id": "dashboard-plan-172b0b86",
+      "active_plan": "/home/bback/repository/agent/.omo/plans/dashboard-plan.md",
+      "plan_name": "dashboard-plan",
+      "status": "completed",
+      "started_at": "2026-05-21T06:22:51.407Z",
+      "updated_at": "2026-05-21T07:04:26.099Z",
+      "session_ids": [
+        "ses_1b6e8470dffewKRW5UjP4dJZ4J"
+      ],
+      "session_origins": {
+        "ses_1b6e8470dffewKRW5UjP4dJZ4J": "direct"
+      },
+      "agent": "atlas",
+      "task_sessions": {
+        "todo:001": {
+          "task_key": "todo:001",
+          "task_label": "001",
+          "task_title": "프로젝트 초기 설정",
+          "session_id": "ses_1b6cb603affes6ouFFjJGgXOND",
+          "agent": "Sisyphus-Junior",
+          "category": "unspecified-high",
+          "updated_at": "2026-05-21T06:31:18.172Z",
+          "started_at": "2026-05-21T06:28:50.341Z",
+          "status": "completed",
+          "ended_at": "2026-05-21T06:31:18.172Z",
+          "elapsed_ms": 147831
+        },
+        "todo:002": {
+          "task_key": "todo:002",
+          "task_label": "002",
+          "task_title": "디자인 시스템 토큰 + 글로벌 CSS",
+          "session_id": "ses_1b6c3926affeCb1p7dtM7mqowe",
+          "agent": "Sisyphus-Junior",
+          "category": "visual-engineering",
+          "updated_at": "2026-05-21T06:37:21.787Z",
+          "started_at": "2026-05-21T06:34:36.145Z",
+          "status": "completed",
+          "ended_at": "2026-05-21T06:37:21.787Z",
+          "elapsed_ms": 165642
+        },
+        "todo:007": {
+          "task_key": "todo:007",
+          "task_label": "007",
+          "task_title": "dashboard 요약 API + 에러 핸들러",
+          "session_id": "ses_1b6be39f3ffeeFgBsGnElkK4eM",
+          "agent": "Sisyphus-Junior",
+          "category": "unspecified-high",
+          "updated_at": "2026-05-21T06:43:28.955Z",
+          "started_at": "2026-05-21T06:39:48.191Z",
+          "status": "completed",
+          "ended_at": "2026-05-21T06:43:28.955Z",
+          "elapsed_ms": 220764
+        },
+        "todo:012": {
+          "task_key": "todo:012",
+          "task_label": "012",
+          "task_title": "에이전트 카드 페이지",
+          "session_id": "ses_1b6b7031bffek8W4aruR7qKjkz",
+          "agent": "Sisyphus-Junior",
+          "category": "visual-engineering",
+          "started_at": "2026-05-21T06:46:10.375Z",
+          "status": "completed",
+          "updated_at": "2026-05-21T06:49:24.423Z",
+          "ended_at": "2026-05-21T06:49:24.423Z",
+          "elapsed_ms": 194048
+        },
+        "todo:016": {
+          "task_key": "todo:016",
+          "task_label": "016",
+          "task_title": "메인 대시보드 요약 화면",
+          "session_id": "ses_1b6b33c9affejTx2eHo2Xvx125",
+          "agent": "Sisyphus-Junior",
+          "category": "visual-engineering",
+          "updated_at": "2026-05-21T06:55:00.815Z",
+          "started_at": "2026-05-21T06:52:15.836Z",
+          "status": "completed",
+          "ended_at": "2026-05-21T06:55:00.815Z",
+          "elapsed_ms": 164979
+        },
+        "todo:018": {
+          "task_key": "todo:018",
+          "task_label": "018",
+          "task_title": "전체 연동 확인 + 더미 데이터 보강",
+          "session_id": "ses_1b6ae72e6ffeAvagSeMjaqA0Ss",
+          "agent": "Sisyphus-Junior",
+          "category": "unspecified-high",
+          "updated_at": "2026-05-21T07:02:45.372Z",
+          "started_at": "2026-05-21T07:02:30.719Z",
+          "status": "completed",
+          "ended_at": "2026-05-21T07:02:45.372Z",
+          "elapsed_ms": 14653
+        },
+        "final-wave:f1": {
+          "task_key": "final-wave:f1",
+          "task_label": "F1",
+          "task_title": "5개 화면 탐색 — 데이터 표시, 버튼 동작, 콘솔 오류 없음",
+          "session_id": "ses_1b6a7ac4bffeHg0kmNF0evTbGz",
+          "agent": "oracle",
+          "updated_at": "2026-05-21T07:04:02.849Z",
+          "started_at": "2026-05-21T07:03:49.429Z",
+          "status": "completed",
+          "ended_at": "2026-05-21T07:04:02.849Z",
+          "elapsed_ms": 13420
+        }
+      },
+      "ended_at": "2026-05-21T07:04:26.099Z",
+      "elapsed_ms": 2494692
+    }
+  },
+  "active_plan": "/home/bback/repository/agent/.omo/plans/dashboard-plan.md",
+  "started_at": "2026-05-21T06:22:51.407Z",
+  "status": "completed",
+  "updated_at": "2026-05-21T07:04:26.099Z",
+  "session_ids": [
+    "ses_1b6e8470dffewKRW5UjP4dJZ4J"
+  ],
+  "session_origins": {
+    "ses_1b6e8470dffewKRW5UjP4dJZ4J": "direct"
+  },
+  "plan_name": "dashboard-plan",
+  "task_sessions": {
+    "todo:001": {
+      "task_key": "todo:001",
+      "task_label": "001",
+      "task_title": "프로젝트 초기 설정",
+      "session_id": "ses_1b6cb603affes6ouFFjJGgXOND",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-05-21T06:31:18.172Z",
+      "started_at": "2026-05-21T06:28:50.341Z",
+      "status": "completed",
+      "ended_at": "2026-05-21T06:31:18.172Z",
+      "elapsed_ms": 147831
+    },
+    "todo:002": {
+      "task_key": "todo:002",
+      "task_label": "002",
+      "task_title": "디자인 시스템 토큰 + 글로벌 CSS",
+      "session_id": "ses_1b6c3926affeCb1p7dtM7mqowe",
+      "agent": "Sisyphus-Junior",
+      "category": "visual-engineering",
+      "updated_at": "2026-05-21T06:37:21.787Z",
+      "started_at": "2026-05-21T06:34:36.145Z",
+      "status": "completed",
+      "ended_at": "2026-05-21T06:37:21.787Z",
+      "elapsed_ms": 165642
+    },
+    "todo:007": {
+      "task_key": "todo:007",
+      "task_label": "007",
+      "task_title": "dashboard 요약 API + 에러 핸들러",
+      "session_id": "ses_1b6be39f3ffeeFgBsGnElkK4eM",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-05-21T06:43:28.955Z",
+      "started_at": "2026-05-21T06:39:48.191Z",
+      "status": "completed",
+      "ended_at": "2026-05-21T06:43:28.955Z",
+      "elapsed_ms": 220764
+    },
+    "todo:012": {
+      "task_key": "todo:012",
+      "task_label": "012",
+      "task_title": "에이전트 카드 페이지",
+      "session_id": "ses_1b6b7031bffek8W4aruR7qKjkz",
+      "agent": "Sisyphus-Junior",
+      "category": "visual-engineering",
+      "started_at": "2026-05-21T06:46:10.375Z",
+      "status": "completed",
+      "updated_at": "2026-05-21T06:49:24.423Z",
+      "ended_at": "2026-05-21T06:49:24.423Z",
+      "elapsed_ms": 194048
+    },
+    "todo:016": {
+      "task_key": "todo:016",
+      "task_label": "016",
+      "task_title": "메인 대시보드 요약 화면",
+      "session_id": "ses_1b6b33c9affejTx2eHo2Xvx125",
+      "agent": "Sisyphus-Junior",
+      "category": "visual-engineering",
+      "updated_at": "2026-05-21T06:55:00.815Z",
+      "started_at": "2026-05-21T06:52:15.836Z",
+      "status": "completed",
+      "ended_at": "2026-05-21T06:55:00.815Z",
+      "elapsed_ms": 164979
+    },
+    "todo:018": {
+      "task_key": "todo:018",
+      "task_label": "018",
+      "task_title": "전체 연동 확인 + 더미 데이터 보강",
+      "session_id": "ses_1b6ae72e6ffeAvagSeMjaqA0Ss",
+      "agent": "Sisyphus-Junior",
+      "category": "unspecified-high",
+      "updated_at": "2026-05-21T07:02:45.372Z",
+      "started_at": "2026-05-21T07:02:30.719Z",
+      "status": "completed",
+      "ended_at": "2026-05-21T07:02:45.372Z",
+      "elapsed_ms": 14653
+    },
+    "final-wave:f1": {
+      "task_key": "final-wave:f1",
+      "task_label": "F1",
+      "task_title": "5개 화면 탐색 — 데이터 표시, 버튼 동작, 콘솔 오류 없음",
+      "session_id": "ses_1b6a7ac4bffeHg0kmNF0evTbGz",
+      "agent": "oracle",
+      "updated_at": "2026-05-21T07:04:02.849Z",
+      "started_at": "2026-05-21T07:03:49.429Z",
+      "status": "completed",
+      "ended_at": "2026-05-21T07:04:02.849Z",
+      "elapsed_ms": 13420
+    }
+  },
+  "agent": "atlas",
+  "ended_at": "2026-05-21T07:04:26.099Z",
+  "elapsed_ms": 2494692
+}

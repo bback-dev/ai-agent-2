@@ -1,0 +1,101 @@
+{
+  "updatedAt": "2026-05-21T06:22:51.000Z",
+  "agents": [
+    {
+      "id": "orchestrator",
+      "name": "오케스트레이터",
+      "role": "orchestrator",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "planner",
+      "name": "플래너",
+      "role": "planner",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "architect",
+      "name": "아키텍트",
+      "role": "architect",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "designer",
+      "name": "디자이너",
+      "role": "designer",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "frontend-developer",
+      "name": "프론트엔드개발자",
+      "role": "frontend-developer",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "server-developer",
+      "name": "서버개발자",
+      "role": "server-developer",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "agent-operator",
+      "name": "에이전트 운영자",
+      "role": "agent-operator",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "reviewer",
+      "name": "리뷰어",
+      "role": "reviewer",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "qa-engineer",
+      "name": "QA엔지니어",
+      "role": "qa-engineer",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "test-writer",
+      "name": "테스트작성자",
+      "role": "test-writer",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "observer",
+      "name": "관찰자",
+      "role": "observer",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    },
+    {
+      "id": "release-manager",
+      "name": "릴리즈매니저",
+      "role": "release-manager",
+      "status": "IDLE",
+      "currentTask": null,
+      "lastRunAt": null
+    }
+  ]
+}

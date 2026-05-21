@@ -1,0 +1,9 @@
+{
+  "lsp": {
+    "markdown": {
+      "command": ["remark-language-server", "--stdio"],
+      "extensions": [".md", ".markdown"],
+      "filetypes": ["markdown"]
+    }
+  }
+}

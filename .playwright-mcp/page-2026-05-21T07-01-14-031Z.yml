@@ -1,0 +1,49 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - text: AGENT
+        - text: OPS
+      - generic [ref=e7]: v0.1.0
+    - generic [ref=e8]:
+      - link "◈ DASHBOARD" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: ◈
+        - text: DASHBOARD
+      - link "◉ AGENTS" [ref=e11] [cursor=pointer]:
+        - /url: /agents
+        - generic [ref=e12]: ◉
+        - text: AGENTS
+      - link "◫ TASKS" [ref=e13] [cursor=pointer]:
+        - /url: /tasks
+        - generic [ref=e14]: ◫
+        - text: TASKS
+      - link "◧ LOGS" [ref=e15] [cursor=pointer]:
+        - /url: /logs
+        - generic [ref=e16]: ◧
+        - text: LOGS
+      - link "◬ STRATEGY" [ref=e17] [cursor=pointer]:
+        - /url: /strategies
+        - generic [ref=e18]: ◬
+        - text: STRATEGY
+    - generic [ref=e19]: OFFLINE
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - heading "LOGS / MEMO" [level=1] [ref=e24]
+      - generic [ref=e25]:
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]: EXECUTION LOG — 0 ENTRIES
+            - generic [ref=e29]:
+              - generic [ref=e30]: "FILTER:"
+              - combobox "FILTER:" [ref=e31] [cursor=pointer]:
+                - option "ALL" [selected]
+          - generic [ref=e33]: // no logs
+        - generic [ref=e34]:
+          - generic [ref=e36]: MEMOS — 0
+          - generic [ref=e38]: // no memos yet
+          - generic [ref=e39]:
+            - generic [ref=e40]: NEW MEMO
+            - textbox "NEW MEMO" [ref=e41]:
+              - /placeholder: 메모 입력...
+            - button "ADD MEMO" [ref=e42] [cursor=pointer]

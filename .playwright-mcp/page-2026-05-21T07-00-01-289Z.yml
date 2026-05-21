@@ -1,0 +1,31 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - text: AGENT
+        - text: OPS
+      - generic [ref=e7]: v0.1.0
+    - generic [ref=e8]:
+      - link "◈ DASHBOARD" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: ◈
+        - text: DASHBOARD
+      - link "◉ AGENTS" [ref=e11] [cursor=pointer]:
+        - /url: /agents
+        - generic [ref=e12]: ◉
+        - text: AGENTS
+      - link "◫ TASKS" [ref=e13] [cursor=pointer]:
+        - /url: /tasks
+        - generic [ref=e14]: ◫
+        - text: TASKS
+      - link "◧ LOGS" [ref=e15] [cursor=pointer]:
+        - /url: /logs
+        - generic [ref=e16]: ◧
+        - text: LOGS
+      - link "◬ STRATEGY" [ref=e17] [cursor=pointer]:
+        - /url: /strategies
+        - generic [ref=e18]: ◬
+        - text: STRATEGY
+    - generic [ref=e19]: OFFLINE
+  - main [ref=e21]:
+    - generic [ref=e22]: LOADING AGENTS...

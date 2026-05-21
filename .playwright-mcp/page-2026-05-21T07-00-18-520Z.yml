@@ -1,0 +1,156 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - text: AGENT
+        - text: OPS
+      - generic [ref=e7]: v0.1.0
+    - generic [ref=e8]:
+      - link "◈ DASHBOARD" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: ◈
+        - text: DASHBOARD
+      - link "◉ AGENTS" [ref=e11] [cursor=pointer]:
+        - /url: /agents
+        - generic [ref=e12]: ◉
+        - text: AGENTS
+      - link "◫ TASKS" [ref=e13] [cursor=pointer]:
+        - /url: /tasks
+        - generic [ref=e14]: ◫
+        - text: TASKS
+      - link "◧ LOGS" [ref=e15] [cursor=pointer]:
+        - /url: /logs
+        - generic [ref=e16]: ◧
+        - text: LOGS
+      - link "◬ STRATEGY" [ref=e17] [cursor=pointer]:
+        - /url: /strategies
+        - generic [ref=e18]: ◬
+        - text: STRATEGY
+    - generic [ref=e19]: OFFLINE
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - heading "TASKS" [level=1] [ref=e25]
+          - paragraph [ref=e26]: 7 TASKS (ALL)
+        - combobox [ref=e27] [cursor=pointer]:
+          - option "ALL AGENTS" [selected]
+          - option "오케스트레이터"
+          - option "플래너"
+          - option "아키텍트"
+          - option "디자이너"
+          - option "프론트엔드개발자"
+          - option "서버개발자"
+          - option "에이전트 운영자"
+          - option "리뷰어"
+          - option "QA엔지니어"
+          - option "테스트작성자"
+          - option "관찰자"
+          - option "릴리즈매니저"
+      - table [ref=e29]:
+        - rowgroup [ref=e30]:
+          - row "TASK ID SUMMARY STATUS AGENT CHANGE" [ref=e31]:
+            - columnheader "TASK ID" [ref=e32]
+            - columnheader "SUMMARY" [ref=e33]
+            - columnheader "STATUS" [ref=e34]
+            - columnheader "AGENT" [ref=e35]
+            - columnheader "CHANGE" [ref=e36]
+        - rowgroup [ref=e37]:
+          - row "task-001 프로젝트 초기 설정 및 의존성 설치 DONE architect DONE SET" [ref=e38]:
+            - cell "task-001" [ref=e39]
+            - cell "프로젝트 초기 설정 및 의존성 설치" [ref=e40]
+            - cell "DONE" [ref=e41]:
+              - generic [ref=e42]: DONE
+            - cell "architect" [ref=e44]
+            - cell "DONE SET" [ref=e45]:
+              - generic [ref=e46]:
+                - combobox [ref=e47] [cursor=pointer]:
+                  - option "PENDING"
+                  - option "IN_PROGRESS"
+                  - option "DONE" [selected]
+                  - option "FAILED"
+                - button "SET" [disabled] [ref=e48]
+          - row "task-002 Agent 도메인 모델 정의 및 스토어 구현 DONE server-developer DONE SET" [ref=e49]:
+            - cell "task-002" [ref=e50]
+            - cell "Agent 도메인 모델 정의 및 스토어 구현" [ref=e51]
+            - cell "DONE" [ref=e52]:
+              - generic [ref=e53]: DONE
+            - cell "server-developer" [ref=e55]
+            - cell "DONE SET" [ref=e56]:
+              - generic [ref=e57]:
+                - combobox [ref=e58] [cursor=pointer]:
+                  - option "PENDING"
+                  - option "IN_PROGRESS"
+                  - option "DONE" [selected]
+                  - option "FAILED"
+                - button "SET" [disabled] [ref=e59]
+          - row "task-003 디자인 시스템 토큰 및 글로벌 CSS 작성 IN PROG frontend-developer IN_PROGRESS SET" [ref=e60]:
+            - cell "task-003" [ref=e61]
+            - cell "디자인 시스템 토큰 및 글로벌 CSS 작성" [ref=e62]
+            - cell "IN PROG" [ref=e63]:
+              - generic [ref=e64]: IN PROG
+            - cell "frontend-developer" [ref=e66]
+            - cell "IN_PROGRESS SET" [ref=e67]:
+              - generic [ref=e68]:
+                - combobox [ref=e69] [cursor=pointer]:
+                  - option "PENDING"
+                  - option "IN_PROGRESS" [selected]
+                  - option "DONE"
+                  - option "FAILED"
+                - button "SET" [disabled] [ref=e70]
+          - row "task-004 SSE 엔드포인트 및 fs.watch 연동 PENDING server-developer PENDING SET" [ref=e71]:
+            - cell "task-004" [ref=e72]
+            - cell "SSE 엔드포인트 및 fs.watch 연동" [ref=e73]
+            - cell "PENDING" [ref=e74]:
+              - generic [ref=e75]: PENDING
+            - cell "server-developer" [ref=e77]
+            - cell "PENDING SET" [ref=e78]:
+              - generic [ref=e79]:
+                - combobox [ref=e80] [cursor=pointer]:
+                  - option "PENDING" [selected]
+                  - option "IN_PROGRESS"
+                  - option "DONE"
+                  - option "FAILED"
+                - button "SET" [disabled] [ref=e81]
+          - row "task-005 에이전트 카드 페이지 UI 구현 PENDING frontend-developer PENDING SET" [ref=e82]:
+            - cell "task-005" [ref=e83]
+            - cell "에이전트 카드 페이지 UI 구현" [ref=e84]
+            - cell "PENDING" [ref=e85]:
+              - generic [ref=e86]: PENDING
+            - cell "frontend-developer" [ref=e88]
+            - cell "PENDING SET" [ref=e89]:
+              - generic [ref=e90]:
+                - combobox [ref=e91] [cursor=pointer]:
+                  - option "PENDING" [selected]
+                  - option "IN_PROGRESS"
+                  - option "DONE"
+                  - option "FAILED"
+                - button "SET" [disabled] [ref=e92]
+          - row "task-006 API 통합 테스트 작성 (Vitest + Supertest) PENDING test-writer PENDING SET" [ref=e93]:
+            - cell "task-006" [ref=e94]
+            - cell "API 통합 테스트 작성 (Vitest + Supertest)" [ref=e95]
+            - cell "PENDING" [ref=e96]:
+              - generic [ref=e97]: PENDING
+            - cell "test-writer" [ref=e99]
+            - cell "PENDING SET" [ref=e100]:
+              - generic [ref=e101]:
+                - combobox [ref=e102] [cursor=pointer]:
+                  - option "PENDING" [selected]
+                  - option "IN_PROGRESS"
+                  - option "DONE"
+                  - option "FAILED"
+                - button "SET" [disabled] [ref=e103]
+          - row "task-007 전체 연동 확인 및 더미 데이터 보강 PENDING qa-engineer PENDING SET" [ref=e104]:
+            - cell "task-007" [ref=e105]
+            - cell "전체 연동 확인 및 더미 데이터 보강" [ref=e106]
+            - cell "PENDING" [ref=e107]:
+              - generic [ref=e108]: PENDING
+            - cell "qa-engineer" [ref=e110]
+            - cell "PENDING SET" [ref=e111]:
+              - generic [ref=e112]:
+                - combobox [ref=e113] [cursor=pointer]:
+                  - option "PENDING" [selected]
+                  - option "IN_PROGRESS"
+                  - option "DONE"
+                  - option "FAILED"
+                - button "SET" [disabled] [ref=e114]

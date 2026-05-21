@@ -1,0 +1,60 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - text: AGENT
+        - text: OPS
+      - generic [ref=e7]: v0.1.0
+    - generic [ref=e8]:
+      - link "◈ DASHBOARD" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: ◈
+        - text: DASHBOARD
+      - link "◉ AGENTS" [ref=e11] [cursor=pointer]:
+        - /url: /agents
+        - generic [ref=e12]: ◉
+        - text: AGENTS
+      - link "◫ TASKS" [ref=e13] [cursor=pointer]:
+        - /url: /tasks
+        - generic [ref=e14]: ◫
+        - text: TASKS
+      - link "◧ LOGS" [ref=e15] [cursor=pointer]:
+        - /url: /logs
+        - generic [ref=e16]: ◧
+        - text: LOGS
+      - link "◬ STRATEGY" [ref=e17] [cursor=pointer]:
+        - /url: /strategies
+        - generic [ref=e18]: ◬
+        - text: STRATEGY
+    - generic [ref=e19]: CONNECTED
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]: SYSTEM OVERVIEW
+        - heading "AGENT OPSDASHBOARD" [level=1] [ref=e25]
+      - generic [ref=e26]:
+        - generic [ref=e27] [cursor=pointer]:
+          - generic: "12"
+          - generic [ref=e28]: TOTAL AGENTS
+          - generic [ref=e29]: "12"
+          - generic [ref=e30]: Registered in system
+          - generic [ref=e31]: VIEW →
+        - generic [ref=e32] [cursor=pointer]:
+          - generic: "1"
+          - generic [ref=e33]: IN PROGRESS
+          - generic [ref=e34]: "1"
+          - generic [ref=e35]: Tasks currently running
+          - generic [ref=e36]: VIEW →
+        - generic [ref=e37] [cursor=pointer]:
+          - generic [ref=e38]: ACTIVE STRATEGY
+          - generic [ref=e39]: 위원회형
+          - generic [ref=e40]: Current model selection strategy
+          - generic [ref=e41]: VIEW →
+        - generic [ref=e42] [cursor=pointer]:
+          - generic [ref=e43]: LATEST LOG
+          - generic [ref=e44]: "\"Wave 2 parallel execution started (6 tas...\""
+          - generic [ref=e45]: "[orchestrator]"
+          - generic [ref=e46]: VIEW →
+      - generic [ref=e47]:
+        - generic [ref=e49]: "SYSTEM STATUS: OPERATIONAL"
+        - generic [ref=e50]: 2026. 5. 21. 오후 3:59:49

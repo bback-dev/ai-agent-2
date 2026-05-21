@@ -1,0 +1,57 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - text: AGENT
+        - text: OPS
+      - generic [ref=e7]: v0.1.0
+    - generic [ref=e8]:
+      - link "◈ DASHBOARD" [ref=e9] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e10]: ◈
+        - text: DASHBOARD
+      - link "◉ AGENTS" [ref=e11] [cursor=pointer]:
+        - /url: /agents
+        - generic [ref=e12]: ◉
+        - text: AGENTS
+      - link "◫ TASKS" [ref=e13] [cursor=pointer]:
+        - /url: /tasks
+        - generic [ref=e14]: ◫
+        - text: TASKS
+      - link "◧ LOGS" [ref=e15] [cursor=pointer]:
+        - /url: /logs
+        - generic [ref=e16]: ◧
+        - text: LOGS
+      - link "◬ STRATEGY" [ref=e17] [cursor=pointer]:
+        - /url: /strategies
+        - generic [ref=e18]: ◬
+        - text: STRATEGY
+    - generic [ref=e19]: OFFLINE
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - heading "MODEL STRATEGY" [level=1] [ref=e24]
+        - generic [ref=e25]:
+          - generic [ref=e26]: "ACTIVE:"
+          - generic [ref=e27]: 위원회형
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]: ACTIVE
+          - generic [ref=e31]: ⬡
+          - generic [ref=e32]: 위원회형
+          - generic [ref=e33]: 여러 에이전트가 동등하게 토론하고 합의를 통해 결정. 복잡한 문제에 적합하며 편향 최소화.
+        - generic [ref=e34] [cursor=pointer]:
+          - generic [ref=e35]: ◈
+          - generic [ref=e36]: 리더형
+          - generic [ref=e37]: 오케스트레이터가 주도하고 나머지 에이전트는 지시를 따름. 빠른 실행과 일관성 확보.
+          - generic [ref=e38]: CLICK TO SELECT →
+        - generic [ref=e39] [cursor=pointer]:
+          - generic [ref=e40]: ◉
+          - generic [ref=e41]: 단독형
+          - generic [ref=e42]: 단일 에이전트가 모든 작업을 처리. 단순하고 빠른 작업에 최적화, 오버헤드 최소.
+          - generic [ref=e43]: CLICK TO SELECT →
+        - generic [ref=e44] [cursor=pointer]:
+          - generic [ref=e45]: ⬢
+          - generic [ref=e46]: 투표형
+          - generic [ref=e47]: 각 에이전트가 독립적으로 결론을 내리고 다수결로 최종 결정. 높은 신뢰성 확보.
+          - generic [ref=e48]: CLICK TO SELECT →
